@@ -1,0 +1,5 @@
+﻿Priority,Page or location,Action,Illustrative evidence (hypothetical),Suggested wording or action,Why it matters,Owner
+1 · High,Product page,Change,No direct citations in three A3 runs. The page says “MOQ 500” with no colour rule.,Confirm and state which models allow mixed colours and any minimum per colour.,The buyer needs to know whether the order qualifies.,Site owner
+2 · High,FAQ,Add,B1 could not establish whether custom colours qualify. The FAQ is silent.,Give the minimum for custom colours or explain how to request a quote.,Avoid applying stock rules to bespoke orders.,Sales team
+3 · High,Site access,Change,Logs confirm an unintended block on the search crawler for a public product page.,"Check the rule against the published IP ranges, correct the block and verify the logs.",The crawler needs access to the page.,Platform or host support
+4 · Medium,Homepage,Keep,"B1 describes the product range and markets accurately, in line with the website.",Leave the introduction as it is.,Buyers can already tell whether the company makes what they need.,No action
